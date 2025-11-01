@@ -1,0 +1,17 @@
+:root {
+  --gradient-1: radial-gradient(800px 400px at 10% 10%, rgba(63, 81, 181, 0.08), transparent);
+  --gradient-2: radial-gradient(1200px 600px at 80% -10%, rgba(0, 150, 136, 0.08), transparent);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-image: var(--gradient-1), var(--gradient-2);
+}
+
+a {
+  text-decoration: none;
+}
+
