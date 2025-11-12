@@ -11,6 +11,8 @@ export default function Footer() {
           <Stack direction="row" spacing={2}>
             <MuiLink href="/features" underline="hover">Features</MuiLink>
             <MuiLink href="/about" underline="hover">About</MuiLink>
+            <MuiLink href="/qnb-token" underline="hover">QNB Token</MuiLink>
+            <MuiLink href="/qwallet" underline="hover">Qwallet</MuiLink>
             <MuiLink href="https://cybranex.gitbook.io/cybranex-docs/" target="_blank" rel="noopener noreferrer" underline="hover">Docs</MuiLink>
           </Stack>
         </Stack>
